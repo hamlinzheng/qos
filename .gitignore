@@ -10,6 +10,11 @@
 *.dll
 *.dylib
 
+# Build folder and binaries
+/build
+/bin
+/install
+
 # Qt-es
 object_script.*.Release
 object_script.*.Debug
